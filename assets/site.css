@@ -206,22 +206,16 @@ footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 12px
   text-underline-offset: 3px;
 }
 
-/* Main content links */
-main a,
-main a:visited {
+#main a,
+#main a:link,
+#main a:visited {
   color: #0066cc;
   text-decoration: none;
 }
 
-/* Link hover */
-main a:hover {
+#main a:hover {
   color: #004499;
   text-decoration: underline;
   text-underline-offset: 3px;
-}
-
-/* Keyboard accessibility */
-main a:focus-visible {
-  outline: 2px solid #0066cc;
-  outline-offset: 3px;
+  background: transparent;
 }
