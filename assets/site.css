@@ -219,3 +219,46 @@ footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 12px
   text-underline-offset: 3px;
   background: transparent;
 }
+
+/* Talks and posters */
+
+/* Talks and posters */
+
+.talk-entry {
+  display: grid;
+  grid-template-columns: 110px minmax(0, 1fr);
+  gap: 22px;
+  padding: 22px 0;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.talk-date {
+  color: #666666;
+  font-size: 0.95rem;
+  padding-top: 3px;
+}
+
+.talk-details h3 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.5;
+  margin: 0 0 6px;
+}
+
+.talk-details p {
+  margin: 5px 0;
+}
+
+.talk-meta {
+  color: #666666;
+  font-size: 0.95rem;
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+  .talk-entry {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+}
